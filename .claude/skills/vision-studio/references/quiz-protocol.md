@@ -4,7 +4,7 @@
 
 Use the quiz to refine the user's product vision, taste, judgment, scope, and desired behavior. The quiz is not a survey. It is a thinking instrument.
 
-The questions must be high-quality and targeted. A good Vision Studio quiz should feel like it was written after studying the actual project, dashboard screenshot, codebase, target users, and research output.
+The questions must be high-quality and targeted. A good Vision Studio quiz should feel like it was written after studying the selected mode, actual project or new-project concept, dashboard screenshot when present, codebase when present, target users, and research output.
 
 ## Default Shape
 
@@ -19,13 +19,17 @@ Ask all three questions in a round together. After each user response, summarize
 ## Question Quality Rules
 
 - Ask questions grounded in current product context, research findings, screenshots, or codebase reality.
-- Use the captured browser screenshot, site-context MVP variation images, vision contrast board, feature MVP variations, tradeoff matrix, and anti-spec to make questions specific.
+- Use the command mode, captured browser screenshot when present, concept/MVP variation images, vision contrast board, feature MVP variations, tradeoff matrix, and anti-spec to make questions specific.
 - Prefer concrete alternatives over vague preference questions.
 - Ask about specific surfaces: dashboard panels, onboarding steps, approval flows, empty states, AI controls, tables, forms, report views, or navigation.
 - Force tradeoffs: simple vs powerful, guided vs flexible, automated vs approval-gated, operational vs expressive, now vs later.
 - Avoid generic questions that could apply to any product.
 - Use the user's target audience and value goal in the question wording.
-- Ask at least one question that helps choose between the three site-context MVP variation images.
+- Ask at least one question that helps choose between the three MVP variation images, whether they are no-reference scratch concepts or site-context evolve concepts.
+
+In `scratch`, quiz the whole product: product promise, target audience, core workflow, platform surfaces, integrations, automation boundaries, visual direction, and first MVP.
+
+In `evolve`, quiz the targeted surface/change: current pain, dashboard behavior, feature variation choice, scope, acceptance tests, and what should remain unchanged.
 
 ## Round 1: Direction And Taste
 

@@ -4,7 +4,7 @@ Use these modules after current-state capture and research, before the quiz. The
 
 ## Browser Surface Capture For Site-Context Images
 
-Create `browser-surface-capture.md` when a live URL, running app, browser target, or screenshotable dashboard surface is available.
+Create `browser-surface-capture.md` in `evolve` mode when a live URL, running app, browser target, or screenshotable dashboard surface is available.
 
 Capture the actual product surface before generating feature MVP images:
 
@@ -16,6 +16,8 @@ Capture the actual product surface before generating feature MVP images:
 - Store captures in `screenshots/`.
 
 Efficiency rule: reuse the same captured screenshot and theme notes for all MVP variation images in the run. Do not recapture the browser for every image unless the user changes target surfaces.
+
+In `scratch` mode, skip browser capture unless the user provides a design reference. Generate no-reference concept images, section variants, and diagrams instead.
 
 ## Vision Contrast Board
 
@@ -49,7 +51,7 @@ Useful contrast lanes:
 
 Create `feature-mvp-variations.md`.
 
-For every recommended feature idea, show three MVP variations. When a browser screenshot exists, each variation should be generated as a site-context concept image based on the actual product screenshot and theme. The image should answer: "How might this feature look on this real dashboard/platform if we chose this direction?"
+For every recommended feature idea or new-project section, show three MVP variations. In `evolve`, when a browser screenshot exists, each variation should be generated as a site-context concept image based on the actual product screenshot and theme. In `scratch`, generate no-reference concept images that explore possible product sections, screens, schemas, or workflows.
 
 These are still not implemented UI screenshots. They are concept images layered from the captured product context.
 
@@ -87,6 +89,12 @@ Prompt pattern:
 
 ```text
 Using the provided screenshot of the actual product surface as the visual reference, create a concept image showing [variation title] added to this same dashboard. Preserve the product's existing typography feel, spacing, navigation, card style, color palette, and density. Do not redesign the whole app. Show only a plausible feature addition for vision exploration. This is a concept image, not implemented UI.
+```
+
+Scratch prompt pattern:
+
+```text
+Create a concept image for [variation title] for a new product that [product promise]. Show a plausible [dashboard/onboarding/workflow/report] section that communicates the idea clearly. Use the vision principles, target audience, and research findings, but do not imply this is an existing app screenshot. This is a concept image for product vision exploration.
 ```
 
 Image count guidance:

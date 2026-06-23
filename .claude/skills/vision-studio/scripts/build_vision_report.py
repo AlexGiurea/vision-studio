@@ -9,7 +9,9 @@ from pathlib import Path
 
 
 SECTION_FILES = [
+    ("Run Mode", "run-mode.md"),
     ("Vision Brief", "vision-brief.md"),
+    ("Canonical Spec Snapshot", "canonical-spec-snapshot.md"),
     ("Current State", "current-state.md"),
     ("Research Digest", "research-digest.md"),
     ("Browser Surface Capture", "browser-surface-capture.md"),
@@ -24,6 +26,7 @@ SECTION_FILES = [
     ("Inferred Taste Principles", "inferred-taste-principles.md"),
     ("Decision Ledger", "decision-ledger.md"),
     ("Spec Mirror", "spec-patch.md"),
+    ("Spec Update Log", "spec-update-log.md"),
     ("Plan Mirror", "plan-patch.md"),
     ("Approval Gate", "approval-gate.md"),
     ("Agent Handoff", "agent-handoff.md"),

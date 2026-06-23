@@ -30,7 +30,9 @@ Remove-Item -Recurse -Force .vision-studio-install
 Then start Claude Code in that project and invoke:
 
 ```text
-/vision-studio I want to advance this project by looking at the dashboard section and clarifying what we can implement to make the platform more valuable for our target users.
+/vision-studio scratch I want to build a new platform that...
+/vision-studio evolve I want to advance this project by looking at the dashboard section and clarifying what we can implement to make the platform more valuable for our target users.
+/vision-studio update-spec Add this new integration, constraint, or product decision to the modular spec.
 ```
 
 ## Install By Asking Claude Code
@@ -41,3 +43,8 @@ In Claude Code, ask:
 Install the Vision Studio skill from https://github.com/AlexGiurea/vision-studio into this project at .claude/skills/vision-studio, then run /vision-studio for my next product vision prompt.
 ```
 
+## Modes
+
+- `scratch`: start from a spoken full-project vision, research the market/category, quiz the whole product direction, create `.vision/spec/vision-spec.md`, generate no-reference concept variants, and produce the mirrored report.
+- `evolve`: read the existing project/spec/code, capture the live browser/dashboard section, generate site-context MVP variation images, quiz the target surface, patch `.vision/spec/vision-spec.md`, and produce the mirrored report.
+- `update-spec`: add or revise modular spec context without running the full workflow.

@@ -2,15 +2,16 @@
 
 ## Source Of Truth
 
-The project spec and plan are canonical. The HTML report is a visual mirror of those artifacts plus the research, quiz answers, diagrams, and visual concepts that produced them.
+`.vision/spec/vision-spec.md` is the canonical modular project vision/spec/plan. The HTML report is a visual mirror of that spec plus the research, quiz answers, diagrams, and visual concepts that produced the latest update.
 
-Never let `report.html` become a hidden alternate plan. If the report shows a recommendation, the same recommendation must appear in `spec-patch.md`, `plan-patch.md`, or the updated project spec/plan.
+Never let `report.html` become a hidden alternate plan. If the report shows a recommendation, the same recommendation must appear in `.vision/spec/vision-spec.md`, `spec-patch.md`, `plan-patch.md`, or the updated project spec/plan.
 
 ## Default Run Directory
 
 Use:
 
 ```text
+.vision/spec/vision-spec.md
 .vision/runs/<yyyy-mm-dd-hhmm>-<slug>/
 ```
 
@@ -26,6 +27,8 @@ research/
 ## Required Files
 
 - `vision-brief.md`: decision question, target surface, constraints.
+- `run-mode.md`: `scratch`, `evolve`, or `update-spec`.
+- `canonical-spec-snapshot.md`: current spec snapshot or summary before/after the run.
 - `current-state.md`: current product and codebase reality.
 - `research-digest.md`: product/design/codebase research.
 - `browser-surface-capture.md`: captured product screenshots, target URL/viewport, visible theme notes, and limitations.
@@ -40,6 +43,7 @@ research/
 - `inferred-taste-principles.md`: interpreted vision principles.
 - `decision-ledger.md`: chosen, rejected, deferred, and unresolved decisions.
 - `spec-patch.md`: proposed or applied project spec update.
+- `spec-update-log.md`: modular spec changes made or proposed by this run.
 - `plan-patch.md`: proposed or applied implementation plan update.
 - `approval-gate.md`: exact scope that can be built later.
 - `agent-handoff.md`: implementation instructions for the future build phase.
@@ -50,7 +54,9 @@ research/
 The report must include:
 
 - Title, run date, project, target surface, and decision question.
+- Command mode and canonical spec status.
 - A "Spec Mirror" section showing the current spec/plan update.
+- A "Canonical Spec Snapshot" section.
 - A "Browser Surface Capture" section showing the real source screenshots and theme notes.
 - A "Vision Contrast Board" section showing candidate directions and wrong directions.
 - A "Feature MVP Variations" section showing three variations per recommended feature idea.
@@ -99,3 +105,19 @@ Store diagram source in `diagrams/` and rendered SVG/PNG files when available.
 - Remaining open questions.
 
 Implementation may start only after the user explicitly asks to build from this gate.
+
+## Canonical Spec Minimum Sections
+
+The canonical spec should include:
+
+- Source vision and update history.
+- Product promise and target users.
+- Platforms, surfaces, and third-party integrations.
+- Core workflows and feature modules.
+- Data/content model.
+- AI/agent roles, instructions, permissions, and approval gates.
+- Visual/taste principles.
+- Research-backed opportunities.
+- Tradeoffs and decisions.
+- Anti-spec, non-goals, and deferred ideas.
+- MVP plan, roadmap, acceptance tests, and build handoff.

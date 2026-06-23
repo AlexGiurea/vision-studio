@@ -1,4 +1,4 @@
 interface:
   display_name: "Vision Studio"
   short_description: "Clarify product vision before implementation"
-  default_prompt: "Use $vision-studio to run the Claude Code vision workflow: capture the dashboard, spawn research passes, quiz me, update the plan, and generate the mirrored HTML report."
+  default_prompt: "Use $vision-studio scratch for a new project or $vision-studio evolve for an ongoing project; maintain the modular vision spec and generate the mirrored HTML report."
