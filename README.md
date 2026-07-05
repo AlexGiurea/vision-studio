@@ -1,6 +1,6 @@
 # Vision Studio
 
-Vision Studio is a Claude Code skill for clarifying product vision before implementation.
+Vision Studio is a Claude Code and Codex skill for clarifying product vision before implementation.
 
 It runs a pre-build workflow:
 
@@ -14,11 +14,11 @@ It runs a pre-build workflow:
 - generate a mirrored `report.html`,
 - stop before implementation.
 
-It prepares the battle plan. It does not build the feature until the user later asks Claude Code to build the approved plan.
+It prepares the battle plan. It does not build the feature until the user later asks Claude Code or Codex to build the approved plan.
 
 ## Install In A Project
 
-From a project root:
+From a project root, install it for Claude Code:
 
 ```powershell
 git clone https://github.com/AlexGiurea/vision-studio.git .vision-studio-install
@@ -41,6 +41,25 @@ In Claude Code, ask:
 
 ```text
 Install the Vision Studio skill from https://github.com/AlexGiurea/vision-studio into this project at .claude/skills/vision-studio, then run /vision-studio for my next product vision prompt.
+```
+
+## Install For Codex
+
+From PowerShell:
+
+```powershell
+git clone https://github.com/AlexGiurea/vision-studio.git .vision-studio-install
+New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
+Copy-Item -Recurse -Force .vision-studio-install\.claude\skills\vision-studio "$HOME\.codex\skills\vision-studio"
+Remove-Item -Recurse -Force .vision-studio-install
+```
+
+Restart Codex, then invoke:
+
+```text
+Use $vision-studio scratch to refine this new product idea before building anything: ...
+Use $vision-studio evolve to inspect this existing app/dashboard and clarify the next product move before implementation.
+Use $vision-studio update-spec to add this decision to the canonical vision spec.
 ```
 
 ## Modes

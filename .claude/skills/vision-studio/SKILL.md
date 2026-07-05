@@ -1,6 +1,6 @@
 ---
 name: vision-studio
-description: Pre-implementation product vision workflow for agentic engineering, especially for Claude Code slash-command use as /vision-studio. Use when the user wants to start a project from scratch with /vision-studio scratch, evolve an ongoing project with /vision-studio evolve, or update the modular canonical spec with /vision-studio update-spec; clarify what to build before code changes; maintain .vision/spec/vision-spec.md as the source-of-truth vision/spec/plan file; capture the real browser surface for ongoing projects; run dynamic workflow/subagent research; create a vision contrast board; generate feature MVP variations with either no-reference concept images for scratch projects or site-context images from actual screenshots for ongoing projects; quiz the user about taste, workflow, scope, and desired UI/product behavior; create tradeoff matrices and anti-specs; generate a mirrored visual HTML report; or later implement only the approved plan compiled by this workflow.
+description: Pre-implementation product vision workflow for Claude Code and Codex. Use when the user wants to start a project from scratch with /vision-studio scratch or $vision-studio scratch, evolve an ongoing project with /vision-studio evolve or $vision-studio evolve, or update the modular canonical spec with /vision-studio update-spec or $vision-studio update-spec; clarify what to build before code changes; maintain .vision/spec/vision-spec.md as the source-of-truth vision/spec/plan file; capture the real browser surface for ongoing projects; run dynamic workflow/subagent research; create a vision contrast board; generate feature MVP variations with either no-reference concept images for scratch projects or site-context images from actual screenshots for ongoing projects; quiz the user about taste, workflow, scope, and desired UI/product behavior; create tradeoff matrices and anti-specs; generate a mirrored visual HTML report; or later implement only the approved plan compiled by this workflow.
 ---
 
 # Vision Studio
@@ -29,6 +29,7 @@ Read these before running the corresponding part of the workflow:
 
 - `references/session-protocol.md`: read before orchestrating a Vision Studio run.
 - `references/claude-code-usage.md`: read when running inside Claude Code, installing into a project, invoking `/vision-studio`, or using dynamic workflows/subagents.
+- `references/codex-usage.md`: read when running inside Codex, installing into `$CODEX_HOME/skills`, or invoking the skill with `$vision-studio`.
 - `references/command-modes-and-spec.md`: read before choosing `scratch`, `evolve`, or `update-spec`, and before editing the canonical spec.
 - `references/visual-decision-modules.md`: read before creating contrast boards, feature MVP variations, tradeoff matrices, or anti-specs.
 - `references/quiz-protocol.md`: read before generating quiz questions or interpreting quiz answers.
@@ -42,6 +43,7 @@ Read these before running the corresponding part of the workflow:
 - In Vision mode, do not edit implementation code, product logic, migrations, routes, components, tests, or configuration.
 - In Vision mode, write artifacts under `.vision/runs/<run-id>/`. Update existing project specs/plans only when the target files are explicit or obvious; otherwise write `spec-patch.md` and `plan-patch.md`.
 - In Claude Code, support direct invocation as `/vision-studio` when this folder is installed at `.claude/skills/vision-studio/`.
+- In Codex, support invocation as `$vision-studio` or "use the Vision Studio skill" when this folder is installed at `$CODEX_HOME/skills/vision-studio` or `~/.codex/skills/vision-studio`.
 - Generate or request visuals where useful: GPT image concepts, product state images, mind maps, Mermaid/D2 diagrams, SVG exports, screenshots, and schemas.
 - In `evolve`, capture the actual target screenshot and use it as the design/theme reference for feature MVP variation images when a browser surface is available.
 - In `scratch`, generate concept images and section variants without claiming they match an existing product surface.
@@ -54,7 +56,7 @@ Read these before running the corresponding part of the workflow:
 1. Parse the subcommand: `scratch`, `evolve`, or `update-spec`. If omitted, infer cautiously and state the chosen mode.
 2. Create or load `.vision/spec/vision-spec.md`.
 3. Define the decision question, target surface, target users, value goal, and constraints.
-4. In Claude Code, use dynamic workflows/subagents when available; otherwise simulate each specialist as a clearly separated pass.
+4. In Claude Code or Codex, use dynamic workflows/subagents when available; otherwise simulate each specialist as a clearly separated pass.
 5. Capture mode-specific context:
    - `scratch`: the user's full spoken project vision, market/category research, target users, platform scope, potential integrations, and initial architecture assumptions.
    - `evolve`: existing spec/plan, repo structure, codebase constraints, live browser screenshots when available, current dashboard/platform behavior, and design/product context.
